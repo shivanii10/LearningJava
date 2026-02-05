@@ -1,0 +1,18 @@
+Different types of variables:
+-access modifiers: public, protected, private and default
+-follow camel case, 
+-variable name will be an identifier (not a keyword, can start with alphabets, _ or $)
+
+Types of variables: primitive and referenced:
+-primitive: value, immutable, cannot be value- has some default value, stored on stack
+-referenced: reference on stack but object on heap, complete obj, can be null, not immutable
+
+
+::Heap and Stack::
+-refer png image 
+
+::ACCESS MODIFIERS for Method, class, variables, constructor::
+-public: access entire application
+-protected: withIn package and child classes
+-private: with in the java class
+-default: no keyword -- access with in package-- not accessible in inner packages 

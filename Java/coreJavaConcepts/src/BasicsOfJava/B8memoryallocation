@@ -1,0 +1,8 @@
+// Memory management in Java
+// refer SS B4VariablesStack&Heaps
+
+JVM : has two parts:
+- Stack: last in first out (sequence), key value pair, has main data of main()
+- Heap: open space (clutter of data), have reference obj.
+
+execution starts from stack and then refers accordingly to heap.

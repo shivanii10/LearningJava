@@ -1,0 +1,26 @@
+Static keyword:
+
+-variable: the object will share common space, same used by different objects. 
+           the value will be same, even though objects are different. refer B12staticKeyword.java 
+           It is a class member not object member, can be accessed with class_name.
+           Ex: static String name;
+
+-Method: static method doesn't need object for it's execution. 
+         example : public static void main()
+         It is used to mainly access methods independent of object creation.
+         It is a class method not object method, can be accessed with class_name.
+         
+-Block: it is executed whenever .class file is created. 
+        It is executed only once on class load.
+        Ex: static{
+                   name = "Mango";
+                   }
+         
+ Note: we can use static variables in non-static methods. refer B12staticKeyword.java.
+ 	   We can't use non-static variables in static methods. 
+ 
+       if there is no obj in a class, static block will also not be executed, 
+       as in object creation two steps are involved- class load and object instantiation.
+       
+       If we want to load class but don't create obj, we can do that using Class.forName("Class_name")
+       It will load the class and static block will be executed, but there will be no object instantiation.
