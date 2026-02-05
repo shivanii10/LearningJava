@@ -1,0 +1,30 @@
+File name and class Name should be same, otherwise Java compiler will give error.
+
+Compile the .java file, cmd: javac file_name.java
+once file is compiled .class will be generated for the same .java file.
+
+once .class is generated, we are good to run the java program file.
+cmd: java class_file_name (no extension)
+
+Ex:
+first.java -- file_name
+javac first.java .. compiling the java file, first.class will be generated in the same path.
+java first -- class_name, program will be executed.
+
+Java : Compile time language, .class file is generated and executed in JVM.
+
+WORA: Write Once Run Anywhere
+
+-Maintainable
+-Readable
+
+---------------------------SHORTCUT-------------------------
+OLD
+Step1 compile 
+step2 run 
+from Java 14 onwards:
+java filename.java -- in one step we can compile and run
+------------------------------------------------------------
+In Java, there can be only one public class class_name in a file, also, In a package there can't be duplicate public class.
+Packages allow grouping of classes.
+Java: Oops: Encapsulation, Inheritance, Polymorphism (Function Overloading/ Function Overriding)
